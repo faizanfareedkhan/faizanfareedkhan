@@ -3,9 +3,9 @@
   "github": {
     "login": "faizanfareedkhan",
     "since": "2022-07-02",
-    "publicRepos": 20,
+    "publicRepos": 21,
     "allTime": {
-      "total": 1310,
+      "total": 1311,
       "perYear": [
         {
           "year": 2022,
@@ -29,7 +29,7 @@
         },
         {
           "year": 2027,
-          "total": 0
+          "total": 1
         }
       ],
       "longestStreak": {
@@ -37,17 +37,17 @@
         "start": "2024-03-12",
         "end": "2024-03-23"
       },
-      "currentStreak": 1
+      "currentStreak": 2
     },
     "thisYear": {
-      "total": 0,
-      "commits": 0,
+      "total": 1,
+      "commits": 1,
       "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
       "restricted": 0,
       "monthly": [
-        0,
+        1,
         null,
         null,
         null,
@@ -65,21 +65,27 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0
       ],
-      "topWeekday": null,
-      "activeDays": 0,
+      "topWeekday": "Friday",
+      "activeDays": 1,
       "elapsedDays": 1,
-      "busiestDay": null,
-      "bestMonth": null,
-      "last30Days": 4,
+      "busiestDay": {
+        "date": "2027-01-01",
+        "count": 1
+      },
+      "bestMonth": {
+        "name": "Jan",
+        "count": 1
+      },
+      "last30Days": 5,
       "averages": {
-        "perDay": 0,
-        "perWeek": 0,
-        "perMonth": 0,
-        "perActiveDay": 0
+        "perDay": 1,
+        "perWeek": 7,
+        "perMonth": 30.436875,
+        "perActiveDay": 1
       }
     }
   },

@@ -42,7 +42,7 @@ Full Stack Developer with 3+ years of experience building production web applica
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/overview-dark.svg">
-    <img alt="GitHub: 1,310 contributions since 2022, 0 in 2027" src="assets/generated/overview-light.svg" width="49%">
+    <img alt="GitHub: 1,311 contributions since 2022, 1 in 2027" src="assets/generated/overview-light.svg" width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/leetcode-dark.svg">
@@ -52,7 +52,7 @@ Full Stack Developer with 3+ years of experience building production web applica
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
-    <img alt="2027 activity: 0 contributions, 0.0 per day on average" src="assets/generated/activity-light.svg" width="99%">
+    <img alt="2027 activity: 1 contributions, 1.0 per day on average" src="assets/generated/activity-light.svg" width="99%">
   </picture>
 </p>
 <p align="center">
