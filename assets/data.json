@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "github": {
     "login": "faizanfareedkhan",
     "since": "2022-07-02",
@@ -26,6 +26,10 @@
         {
           "year": 2026,
           "total": 829
+        },
+        {
+          "year": 2027,
+          "total": 0
         }
       ],
       "longestStreak": {
@@ -36,52 +40,46 @@
       "currentStreak": 1
     },
     "thisYear": {
-      "total": 829,
-      "commits": 38,
-      "pullRequests": 2,
+      "total": 0,
+      "commits": 0,
+      "pullRequests": 0,
       "reviews": 0,
       "issues": 0,
-      "restricted": 786,
+      "restricted": 0,
       "monthly": [
-        5,
-        102,
-        113,
-        112,
-        96,
-        45,
-        59,
-        73,
-        90,
-        111,
-        19,
-        4
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ],
       "weekdays": [
-        136,
-        172,
-        126,
-        152,
-        103,
-        45,
-        95
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
-      "topWeekday": "Tuesday",
-      "activeDays": 184,
-      "elapsedDays": 365,
-      "busiestDay": {
-        "date": "2026-10-25",
-        "count": 32
-      },
-      "bestMonth": {
-        "name": "Mar",
-        "count": 113
-      },
+      "topWeekday": null,
+      "activeDays": 0,
+      "elapsedDays": 1,
+      "busiestDay": null,
+      "bestMonth": null,
       "last30Days": 4,
       "averages": {
-        "perDay": 2.271232876712329,
-        "perWeek": 15.8986301369863,
-        "perMonth": 69.12923116438355,
-        "perActiveDay": 4.505434782608695
+        "perDay": 0,
+        "perWeek": 0,
+        "perMonth": 0,
+        "perActiveDay": 0
       }
     }
   },
